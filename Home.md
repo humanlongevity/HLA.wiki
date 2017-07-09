@@ -1,7 +1,3 @@
-Welcome to the HLA wiki!
-
-xHLA: Fast and accurate HLA typing from short read sequence data
-================================================================
 The Human Leukocyte Antigen (HLA) gene complex on human chromosome
 6 is one of the most polymorphic regions in the human
 genome, and contributes in large part to the diversity of the immune
