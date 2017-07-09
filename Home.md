@@ -34,7 +34,7 @@ docker run -v `pwd`:`pwd` -w `pwd` docker-dev.hli.io/xchao/hla \
 ```
 
 For other types of BAMs, pre-processing is required. Please check details
-[here]().
+[here](wiki/BAMs-compatible-with-xHLA).
 
 Output is a JSON file that lists 12 HLA alleles, 2 for each of the HLA genes:
 
